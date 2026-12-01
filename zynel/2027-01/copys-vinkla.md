@@ -1,8 +1,8 @@
 # Vinkla · Enero 2027 (desde el 15 ene) · copys
 
-Hora: 12:00 (Madrid). Cuenta de Metricool: ZYNEL (se renombrará a VINKLA en enero). Piezas aprobadas, solo cambiado logo (isotipo "a") y nombre. Reels R1 (15 ene) y R2 (21 ene) rehechos con fotos/vídeos nuevos. Nada subido a Metricool hasta tu OK.
+Hora: 12:00 (Madrid). Cuenta de Metricool: ZYNEL (se renombrará a VINKLA en enero). Piezas aprobadas, solo cambiado logo (isotipo "a") y nombre. Reels R1 (15 ene) y R2 (21 ene): montajes anteriores con logo y nombre Vinkla. Nada subido a Metricool hasta tu OK.
 
-## 15 ene · IG+FB+TikTok · R1 · Personas + IA (reel, fotos de manos robot, 19,6 s, solo efectos)
+## 15 ene · IG+FB+TikTok · R1 · Personas + IA (reel, montaje de enero rebrandeado, 26 s, solo efectos)
 Pilar: Humanización. Objetivo: posicionar a Vinkla como equipo humano con tecnología. KPI: reproducciones completas y mensajes directos.
 
 ¿La IA va a quitarte el trabajo? No. Pero sí el trabajo repetitivo.

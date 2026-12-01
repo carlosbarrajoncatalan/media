@@ -42,7 +42,7 @@ def paste(base,im,xy):
     base.alpha_composite(im,(int(xy[0]),int(xy[1])))
 def footer(base,bg,y=1262):
     # isotype tile + tagline, centred as a group
-    tile=(TEAL,SLATE,YEL) if bg==SLATE else (SLATE,YEL,CORAL)
+    tile={SLATE:(TEAL,SLATE,YEL),OFF:(SLATE,YEL,CORAL),CORAL:(YEL,SLATE,CORAL),TEAL:(SLATE,CORAL,TEAL),YEL:(SLATE,YEL,CORAL)}[bg]
     iso=isotype(84,*tile); txt='RRSS | WEB | MARKETING | IA'; f=font(26,'Medium'); sp=3
     tw=sum(f.getlength(ch)+sp for ch in txt)-sp; gap=22; total=84+gap+tw; x0=(W-total)/2
     paste(base,iso,(x0,y-42))
@@ -61,19 +61,19 @@ SL=[('CPL',SLATE,YEL,OFF,YEL,SLATE,'euro'),('CTR',OFF,CORAL,SLATE,CORAL,OFF,'cur
     ('CRM',TEAL,SLATE,SLATE,YEL,SLATE,'card'),('EMBUDO',SLATE,TEAL,OFF,TEAL,SLATE,'funnel'),('LEAD',YEL,SLATE,SLATE,SLATE,YEL,'target')]
 def slide(i,key,bg,acr,txt,tile,glyph,icon):
     im=Image.new('RGBA',(W,H),bg); d=ImageDraw.Draw(im)
-    paste(im,tile_icon(icon,176,tile,glyph),((W-176)/2,150))
+    paste(im,tile_icon(icon,176,tile,glyph),((W-176)/2,120))
     if key=='LEAD':
-        d.text((W/2,545),'LEAD',font=font(128,'Bold'),fill=acr,anchor='mm')
-        d.text((W/2,665),'CUALIFICADO',font=font(128,'Bold'),fill=acr,anchor='mm')
-        yt=830
+        d.text((W/2,410),'LEAD',font=font(128,'Bold'),fill=acr,anchor='mm')
+        d.text((W/2,530),'CUALIFICADO',font=font(128,'Bold'),fill=acr,anchor='mm')
+        yt=690
     else:
-        d.text((W/2,600),key,font=font(210,'Bold'),fill=acr,anchor='mm'); yt=830
+        d.text((W/2,455),key,font=font(230,'Bold'),fill=acr,anchor='mm'); yt=690
     t,b=BODY[key]
     d.text((W/2,yt),t,font=font(66,'Bold'),fill=txt,anchor='mm')
-    f=font(40,'Regular'); ls=wrap(b,f,800)
-    y=yt+95
+    f=font(42,'Regular'); ls=wrap(b,f,820)
+    y=yt+92
     for l in ls:
-        d.text((W/2,y),l,font=f,fill=txt,anchor='mm'); y+=58
+        d.text((W/2,y),l,font=f,fill=txt,anchor='mm'); y+=60
     footer(im,bg)
     return im
 def cover():
