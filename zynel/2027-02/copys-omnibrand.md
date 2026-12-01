@@ -3,7 +3,7 @@
 ## Mié 3 feb · IG + FB · Carrusel «Así funciona» (5 diapositivas)
 Tu mes de redes sociales en una sola tarde. 🗓️
 
-Con Vinkla OmniBrand conectas tus redes, nos cuentas cómo es tu marca, subes tus fotos y la IA prepara el calendario del mes con posts, reels y carrusel. Tú lo revisas, cambias lo que quieras y lo apruebas. Nada se publica sin tu aprobación.
+Con Vinkla OmniBrand conectas tus redes, nos cuentas cómo es tu marca, subes tus fotos y la IA prepara el calendario del mes con posts, reels, carrusel y stories. Tú lo revisas, cambias lo que quieras y lo apruebas. Nada se publica sin tu aprobación.
 
 Desliza para ver cómo funciona 👉
 
@@ -25,7 +25,7 @@ Nada se publica sin tu aprobación.
 ## Lun 8 feb · IG + FB · Page post «La IA propone. Tú decides.»
 La IA propone. Tú decides. ✅
 
-Vinkla OmniBrand redacta tus posts y reels con tus fotos reales. Tú los revisas, cambias lo que quieras y los apruebas antes de publicar.
+Vinkla OmniBrand redacta tus posts, reels y stories con tus fotos reales. Tú los revisas, cambias lo que quieras y los apruebas antes de publicar.
 
 Solicita tu demo en vinkla.es/omnibrand
 
@@ -51,13 +51,16 @@ Solicita tu demo: vinkla.es/omnibrand
 
 #Vinkla #OmniBrand #RedesSociales #Pymes #IA
 
-## Mar 16 feb · LinkedIn · Imagen «¿Llevas las redes de varias marcas?»
-¿Llevas las redes de varias marcas?
+## Mar 16 feb · LinkedIn · Imagen «Tu calendario de redes en 4 pasos»
+Tu calendario de redes en 4 pasos.
 
-Con Vinkla OmniBrand, cada marca tiene su propio espacio: su ADN de marca (tono, colores, logo y tipografía), su banco de fotos y su calendario del mes. Un panel por marca, sin mezclar nada.
+1️⃣ Conectas tus redes.
+2️⃣ Nos cuentas cómo es tu marca: servicios, público, tono, colores, logo y tipografía.
+3️⃣ Subes tus fotos.
+4️⃣ La IA prepara el calendario del mes con posts, reels, carrusel y stories; tú lo revisas, cambias lo que quieras y lo apruebas.
 
-Pensado para agencias y para quien gestiona más de un negocio. La IA propone; cada marca aprueba.
+Nada se publica sin tu aprobación. Todo un mes programado en una sola tarde.
 
 Solicita tu demo: vinkla.es/omnibrand
 
-#Vinkla #OmniBrand #Agencias #RedesSociales #IA
+#Vinkla #OmniBrand #RedesSociales #Pymes #IA
