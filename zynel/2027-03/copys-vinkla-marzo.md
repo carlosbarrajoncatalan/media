@@ -85,3 +85,47 @@ Tu WhatsApp, siempre atendido.
 👉 Pide tu demo en vinkla.es
 
 #ClínicaDental #Odontología #SaludBucodental #WhatsApp #Vinkla360
+# Vinkla · Marzo 2027 · Tanda 2 (carruseles) · copys
+
+Hora: 12:00 (Madrid). Instagram + Facebook. Nada subido hasta tu OK.
+
+## 9 mar · C1 · «Tus seguidores no son tuyos» (lista de emails) · 6 diapositivas
+Pilar: Educación. Objetivo: explicar por qué una lista de emails propia vale más que los seguidores y abrir la puerta a web + CRM + automatización. KPI: guardados y compartidos.
+
+Tus seguidores no son tuyos. Son de la red social.
+
+Ella decide cuánta gente ve lo que publicas, puede cambiar las reglas mañana y, si un día pierdes la cuenta, pierdes el contacto con tu comunidad.
+
+Tu lista de emails, en cambio, sí es tuya:
+📩 Llegas a la bandeja de entrada, sin depender de un algoritmo.
+🔒 Los contactos están en tu CRM, no en una plataforma ajena.
+📝 Un formulario en tu web convierte seguidores en clientes con nombre.
+⚡ Los emails automáticos hacen el seguimiento por ti.
+
+Redes para que te conozcan. Email para no perderlos. Así funciona el marketing 360.
+
+¿Tienes ya tu lista de emails o todo depende de tus redes? Te leemos 👇
+
+vinkla.es
+
+#EmailMarketing #Marketing360 #Automatización #Vinkla360 #Pymes
+
+## 23 mar · C2 · «4 errores al publicar en redes» (OmniBrand) · 6 diapositivas
+Pilar: Educación / Portfolio. Objetivo: errores comunes con la solución de OmniBrand, enseñando cómo se usa y no prometiendo resultados. KPI: guardados, comentarios y solicitudes de demo.
+
+¿Publicas a rachas? No eres el único 🙋
+
+Estos son los 4 errores que más vemos en las redes de pymes y autónomos:
+1️⃣ Publicar a rachas: tres posts una semana y luego nada.
+2️⃣ Cada post parece de una marca distinta.
+3️⃣ Fotos de stock que podrían ser de cualquiera.
+4️⃣ Textos genéricos que no hablan de lo que se ve en la foto.
+
+Con OmniBrand, nuestra herramienta, subes las fotos de tu negocio y tienes el calendario del mes con tu ADN de marca: posts, reels, carrusel y stories, cada texto pensado para su foto. Tú revisas, cambias lo que quieras y apruebas.
+
+Todo un mes programado en una sola tarde.
+
+¿Cuál de los 4 cometes tú? Cuéntanoslo 👇
+👉 Solicita tu demo: vinkla.es/omnibrand
+
+#OmniBrand #Vinkla360 #RedesSociales #Pymes #Autónomos
