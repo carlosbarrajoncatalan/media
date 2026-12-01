@@ -1,6 +1,17 @@
 # Vinkla · Enero 2027 (desde el 15 ene) · copys
 
-Hora: 12:00 (Madrid). Cuenta de Metricool: ZYNEL (se renombrará a VINKLA en enero). Piezas aprobadas, solo cambiado logo (isotipo "a") y nombre. Pendiente: reel R2 (21 ene) con logo y cierre VINKLA; los carruseles y posts se programan tras tu OK.
+Hora: 12:00 (Madrid). Cuenta de Metricool: ZYNEL (se renombrará a VINKLA en enero). Piezas aprobadas, solo cambiado logo (isotipo "a") y nombre. Reels R1 (15 ene) y R2 (21 ene) rehechos con fotos/vídeos nuevos. Nada subido a Metricool hasta tu OK.
+
+## 15 ene · IG+FB+TikTok · R1 · Personas + IA (reel, fotos de manos robot, 19,6 s, solo efectos)
+Pilar: Humanización. Objetivo: posicionar a Vinkla como equipo humano con tecnología. KPI: reproducciones completas y mensajes directos.
+
+¿La IA va a quitarte el trabajo? No. Pero sí el trabajo repetitivo.
+
+En Vinkla, la IA se encarga de lo repetitivo y las personas, de la estrategia y la creatividad. ¿Quieres un equipo así para tu marca?
+
+Escríbenos o entra en vinkla.es
+
+#Vinkla360 #InteligenciaArtificial #MarketingDigital #Automatización #AgenciaDeMarketing
 
 ## 21 ene · IG+FB+TikTok · R2 · ¿Quién contesta a las 23:40? (reel, programado)
 Pilar: Educación 360. Objetivo: mostrar el valor de la respuesta inmediata con chatbot. KPI: comentarios con la palabra CHAT y mensajes directos.
