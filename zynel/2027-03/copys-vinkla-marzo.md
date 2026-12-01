@@ -1,0 +1,87 @@
+# Vinkla · Marzo 2027 · Tanda 1 (page posts y LinkedIn) · copys
+
+Hora: 12:00 (Madrid). Cuenta de Metricool: ZYNEL. Nada subido hasta tu OK.
+
+## 1 mar · IG + FB (+ Google Business) · PP1 · OmniBrand: ¿tus redes ya saben qué van a publicar?
+Pilar: Portfolio/Servicios. Objetivo: demos de OmniBrand en el arranque de mes. KPI: clics al enlace y mensajes con «demo».
+
+Marzo acaba de empezar. ¿Tus redes ya tienen plan o vuelven a quedarse para mañana?
+
+Con OmniBrand subes las fotos de tu negocio y tienes el mes preparado: posts, reels, carrusel y stories. Tú lo revisas, cambias lo que quieras y lo apruebas. Se publica solo.
+
+Todo un mes programado en una sola tarde.
+
+👉 Solicita tu demo: vinkla.es/omnibrand
+
+#OmniBrand #Vinkla360 #RedesSociales #Pymes #Autónomos
+
+**Google Business (misma imagen):** Marzo ya ha empezado. Con OmniBrand, de Vinkla, preparas el mes de redes de tu negocio con tus propias fotos: posts, reels, carrusel y stories. Tú revisas y apruebas. Solicita tu demo. Botón: «Más información» → vinkla.es/omnibrand.
+
+## 4 mar · LinkedIn · Marketing 360 conectado
+Pilar: Autoridad. Objetivo: asentar la marca Vinkla y explicar qué es marketing 360. KPI: impresiones e interacciones de perfiles de empresa.
+
+Marketing 360 no es estar en todas partes.
+
+Es que todo esté conectado:
+· Una web que recoge contactos.
+· Redes que llevan a esa web.
+· Anuncios que se miden de verdad.
+· Un CRM que no deja a nadie sin respuesta.
+· Automatización e IA para lo repetitivo, y personas para la estrategia.
+
+Cuando cada pieza va por su lado, se pierde dinero en los huecos. Por eso nos llamamos Vinkla: de vínculo. Conectamos marcas con personas, creatividad con tecnología y cada acción con un resultado medible.
+
+¿Cuál de esas piezas está hoy desconectada en tu empresa?
+
+vinkla.es
+
+#Marketing360 #Vinkla360 #MarketingDigital #Automatización
+
+## 15 mar · IG + FB · PP2 · Día del Consumidor (v2, sin logo ni pie)
+Pilar: Educación. Objetivo: conectar con el problema de responder tarde (puente a automatización y chatbots). KPI: comentarios y mensajes directos.
+
+Hoy es el Día Mundial de los Derechos del Consumidor 🛒
+
+Y el consumidor de hoy no espera al lunes: te escribe a las once de la noche, un domingo o desde el sofá. Si nadie le contesta, sigue buscando.
+
+Responder rápido ya no es un extra: es parte del servicio. Una web clara, un WhatsApp atendido y respuestas automáticas bien hechas lo hacen posible sin tener a nadie pegado al móvil.
+
+¿Cuánto tardas tú en contestar un mensaje? Cuéntanoslo 👇
+
+vinkla.es
+
+#DíaDelConsumidor #AtenciónAlCliente #Automatización #Vinkla360
+
+## 18 mar · LinkedIn · OmniBrand: así se usa un martes por la tarde
+Pilar: Educación / Portfolio. Objetivo: enseñar el uso real de la herramienta desde el día a día del negocio, no venderla. KPI: comentarios, guardados y solicitudes de demo.
+
+Martes, 17:00. Subo las fotos del mes.
+17:20. Reviso el calendario que me ha preparado OmniBrand.
+18:00. Cambio un par de textos, apruebo y listo.
+
+Así se usa: subes las fotos de tu negocio y tienes el mes de posts, reels, carrusel y stories. Lo revisas, cambias lo que quieras y lo apruebas. Después se publica solo en tus redes.
+
+No hace falta saber de diseño ni de marketing, solo conocer tu negocio. Todo un mes programado en una sola tarde.
+
+¿Quieres ver cómo quedaría con las fotos de tu negocio? Solicita tu demo: vinkla.es/omnibrand
+
+#OmniBrand #Vinkla360 #RedesSociales #Pymes #Autónomos
+
+## 20 mar · IG + FB · PP3 · Vinkla Recepción · Día Mundial de la Salud Bucodental
+Pilar: Portfolio/Servicios. Objetivo: demos de Vinkla Recepción con clínicas dentales. KPI: solicitudes de demo por WhatsApp.
+
+Hoy es el Día Mundial de la Salud Bucodental 🦷 y cae en sábado.
+
+Tu clínica está cerrada, pero tus pacientes siguen escribiendo: para pedir cita, cambiarla o preguntar por una urgencia. El lunes, recepción se encuentra el WhatsApp lleno.
+
+Vinkla Recepción atiende el WhatsApp de tu clínica con tu mismo número:
+✅ Da, cambia y cancela citas con huecos reales de tu agenda.
+✅ Entiende notas de voz y contesta en el idioma del paciente.
+✅ Deja las urgencias apuntadas para que tu equipo llame a primera hora.
+✅ Nunca da consejos médicos: si no sabe algo, lo deja apuntado.
+
+Tu WhatsApp, siempre atendido.
+
+👉 Pide tu demo en vinkla.es
+
+#ClínicaDental #Odontología #SaludBucodental #WhatsApp #Vinkla360
