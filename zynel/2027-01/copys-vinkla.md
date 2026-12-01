@@ -14,7 +14,7 @@ Comenta CHAT y te enseñamos cómo montarlo.
 #ManyChat #Chatbot #Automatización #MarketingDigital #Vinkla360
 
 ## 26 ene · IG+FB · C2 · Glosario 360 (carrusel, 8 diapositivas, borrador)
-Pilar: Autoridad. Objetivo: posicionar a Zynel como referente que explica sin jerga. KPI: guardados y compartidos.
+Pilar: Autoridad. Objetivo: posicionar a Vinkla como referente que explica sin jerga. KPI: guardados y compartidos.
 
 Glosario 360: CPL, CTR, ROAS, CRM, embudo y lead cualificado, explicados sin jerga.
 
