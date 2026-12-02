@@ -129,3 +129,57 @@ Todo un mes programado en una sola tarde.
 👉 Solicita tu demo: vinkla.es/omnibrand
 
 #OmniBrand #Vinkla360 #RedesSociales #Pymes #Autónomos
+# Vinkla · Marzo 2027 · Tanda 3 (reels) · copys
+
+Redes: Instagram + Facebook + TikTok + YouTube Shorts. Hora: 12:00 (Madrid). Para revisar: todavía sin voz ni música (solo efectos suaves). Con el OK de cada vídeo: voz en off (ElevenLabs, Cristina) + música vlog suave, y se programa.
+
+## 3 mar · R1 · Vinkla Recepción · «Domingo, 23:40» (28 s)
+Pilar: Portfolio/Servicios. Objetivo: demos de Vinkla Recepción con clínicas dentales. KPI: retención a 3 s y solicitudes de demo.
+
+Domingo, 23:40. Un paciente escribe para cambiar su cita del lunes… y recepción ya ha cerrado.
+
+Con Vinkla Recepción, el WhatsApp de tu clínica contesta al momento, con tu mismo número y con huecos reales de tu agenda. El lunes, tu equipo se lo encuentra todo apuntado: citas nuevas, cambios, cancelaciones y urgencias.
+
+✅ Entiende notas de voz
+✅ Contesta en el idioma del paciente
+✅ Apunta las urgencias para llamar a primera hora
+✅ Nunca da consejos médicos
+
+Tu WhatsApp, siempre atendido. Pide tu demo en vinkla.es
+
+#ClínicaDental #Odontología #WhatsApp #Vinkla360
+**YouTube Shorts · título:** Domingo, 23:40: ¿quién contesta el WhatsApp de tu clínica? #Shorts
+
+## 11 mar · R2 · OmniBrand por dentro (28 s)
+Pilar: Educación / Portfolio. Objetivo: enseñar cómo se usa OmniBrand, paso a paso. KPI: visualizaciones completas y solicitudes de demo.
+
+Así se usa OmniBrand, nuestra herramienta para llevar las redes de tu negocio:
+
+1️⃣ Subes tus fotos (las de tu negocio, no de stock).
+2️⃣ La IA prepara tu mes: posts, reels, carrusel y stories.
+3️⃣ Cambias lo que quieras: textos, fotos y canción.
+4️⃣ Apruebas y se publica solo. Sin tu OK no sale nada.
+
+Todo un mes programado en una sola tarde.
+
+👉 Solicita tu demo: vinkla.es/omnibrand
+
+#OmniBrand #Vinkla360 #RedesSociales #Pymes #Autónomos
+**YouTube Shorts · título:** Tu mes de redes en una sola tarde: así funciona OmniBrand #Shorts
+
+## 24 mar · R3 · Semana Santa: déjalo en automático (27 s)
+Pilar: Autoridad / Humanización. Objetivo: posicionar a Vinkla en automatización con un momento real del calendario. KPI: compartidos y mensajes directos.
+
+Tú te vas de vacaciones en Semana Santa 🧳 Pero tus clientes siguen escribiendo: «¿Abrís el Jueves Santo?», «¿Tenéis hueco el lunes?», «¿Me mandáis precio?».
+
+3 cosas que puedes dejar en automático antes de irte:
+1️⃣ Las respuestas de WhatsApp: horarios, citas y dudas, al momento.
+2️⃣ Tus redes, programadas, aunque tú estés en la playa.
+3️⃣ Los emails de seguimiento, para que nadie se quede sin respuesta.
+
+Desconecta tú. Que tu negocio siga conectado.
+
+Hablemos en vinkla.es
+
+#SemanaSanta #Automatización #Marketing360 #Vinkla360
+**YouTube Shorts · título:** Semana Santa: 3 cosas que tu negocio puede dejar en automático #Shorts
