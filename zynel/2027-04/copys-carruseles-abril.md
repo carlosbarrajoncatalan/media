@@ -14,12 +14,14 @@ Guarda este carrusel para tu próxima sesión de fotos y solicita tu demo 👉 v
 
 #FotografíaConMóvil #RedesSociales #Pymes #OmniBrand #Vinkla360
 
-## Mar 27 abr · IG + FB · C2 Recepción «3 dudas de dueños de clínica»
-Cuando hablamos con dueños de clínicas dentales sobre automatizar el WhatsApp, siempre salen las mismas tres dudas 👇
+## Mar 27 abr · IG + FB · C2 Vinkla Recepción «3 dudas» (v2)
+¿Tienes una clínica dental y el WhatsApp no para? Te presentamos Vinkla Recepción, nuestro servicio para clínicas: un asistente que atiende el WhatsApp de tu clínica con tu mismo número y da, cambia y cancela citas con los huecos reales de tu agenda.
+
+Cuando se lo contamos a dueños de clínicas, siempre salen tres dudas 👇
 
 ❓ ¿Y si el paciente pide algo raro? No se lo inventa: lo deja apuntado para que tu equipo le llame. Y nunca da consejos médicos.
 👥 ¿Recepción pierde el control? No. Cubre el WhatsApp cuando tu equipo no llega y le deja todo apuntado. Tú eliges: solo fuera de horario o 24/7.
-📱 ¿Tengo que cambiar de número? No. Atiende con el mismo número de siempre y da citas con los huecos reales de tu agenda.
+🗓️ ¿Funciona con mi programa? Se conecta con Optimydent, DriCloud, Dentalink, Pabau y Clinic Cloud (vía Doctoralia). Si tu programa no permite conexión, recoge la petición y recepción solo tiene que confirmarla.
 
 Tu WhatsApp, siempre atendido. Ningún paciente sin respuesta.
 
