@@ -1,6 +1,6 @@
 # Campaña ZYNEL OmniBrand (lanzamiento del SaaS)
 
-Piezas de la campaña de lanzamiento de ZYNEL OmniBrand (zynel.es/omnibrand). Carpeta propia para no mezclarla con las publicaciones mensuales de Zynel (`zynel/AAAA-MM/`).
+Piezas de la campaña de lanzamiento de ZYNEL OmniBrand (zynel.es/omnibrand). Carpeta propia para no mezclarla con las publicaciones mensuales de Zynel (`vinkla/AAAA-MM/`).
 
 Aún sin fecha de lanzamiento: los archivos no llevan fecha en el nombre. Cuando estén programados en GHL, NO moverlos ni renombrarlos (las publicaciones apuntan a estas URL).
 
@@ -13,4 +13,4 @@ Nomenclatura: `plataformas_tipo_tema.ext` (IG Instagram, FB Facebook, TT TikTok,
 
 Textos de la campaña: en el Proyecto «OmniBrand» de Claude (`textos-campana-zynel-omnibrand.md`).
 
-URL: `https://raw.githubusercontent.com/carlosbarrajoncatalan/zynel-media/main/zynel/omnibrand-campana/<archivo>`
+URL: `https://raw.githubusercontent.com/carlosbarrajoncatalan/media/main/vinkla/omnibrand-campana/<archivo>`

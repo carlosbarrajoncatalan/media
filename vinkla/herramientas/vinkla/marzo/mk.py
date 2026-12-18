@@ -7,7 +7,7 @@ SLATE = (0x3C, 0x4C, 0x59); TEAL = (0x5E, 0xBF, 0xB5); YEL = (0xF2, 0xA7, 0x1B)
 CORAL = (0xF2, 0x63, 0x63); OFF = (0xF2, 0xEB, 0xEC); TITLE = (0x2F, 0x3D, 0x49)
 UP = '/mnt/user-data/uploads/'
 OUT = '/home/claude/work/m3/out/'
-GLYPH = open('/home/claude/media/zynel/herramientas/vinkla/glyph_a.txt').read()
+GLYPH = open('/home/claude/media/vinkla/herramientas/vinkla/glyph_a.txt').read()
 
 _fc = {}
 def font(size, w='Bold'):
